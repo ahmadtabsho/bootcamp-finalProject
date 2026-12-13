@@ -1,5 +1,8 @@
 import 'regenerator-runtime/runtime';
 
+// Get a free key at https://www.omdbapi.com/apikey.aspx
+const API_KEY = "YOUR_OMDB_API_KEY";
+
 let movies = [
 	"The Witcher",
 	"Batman",
@@ -25,7 +28,7 @@ function createmovies(){
 }
 
 async function getMovie(movieName, isShow = 0) {
-	const API = `http://www.omdbapi.com/?i=tt3896198&apikey=2ab9763c&t=${movieName}`;
+	const API = `http://www.omdbapi.com/?i=tt3896198&apikey=${API_KEY}&t=${movieName}`;
   
   let result = await fetch(API)
 	  .then((response) => response.json())
@@ -87,7 +90,7 @@ window.searchFun = function searchFun(){
 }
 
 async function searchMovie(movieName) {
-	const API = `http://www.omdbapi.com/?i=tt3896198&apikey=2ab9763c&s=${movieName}`;
+	const API = `http://www.omdbapi.com/?i=tt3896198&apikey=${API_KEY}&s=${movieName}`;
   
   let result = await fetch(API)
 	  .then((response) => response.json())

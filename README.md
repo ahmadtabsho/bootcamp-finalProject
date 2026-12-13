@@ -15,6 +15,8 @@ JavaScript (Fetch API, async/await), Sass with BEM class names, and the Parcel b
 
 ## Run it
 
+Get a free [OMDb API key](https://www.omdbapi.com/apikey.aspx) and set `API_KEY` in `src/assets/js/main.js`, then:
+
 ```bash
 npm install
 npx parcel src/index.html
